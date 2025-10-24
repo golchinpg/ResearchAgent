@@ -1,21 +1,23 @@
 # Research Agent
 
-An AI-powered research assistant built with LangChain and Anthropic Claude that can search the web, query Wikipedia, and generate structured research reports.
+An AI-powered research assistant built with LangChain, LangGraph, and Anthropic Claude.  
+The agent now performs a planning step before conducting research to improve the depth and structure of its responses.
 
 ## Features
 
-- **Multi-tool Research**: Combines web search, Wikipedia queries, and file saving
-- **Structured Output**: Returns research results in a consistent JSON format
-- **LLM Integration**: Supports both OpenAI GPT and Anthropic Claude models
-- **ReAct Agent**: Uses the ReAct (Reasoning + Acting) pattern for intelligent tool selection
+- **Research Planning (New)**: The agent first generates a research plan that defines objectives, sub-questions, keywords, and suggested tools.
+- **Multi-tool Research**: Combines web search, Wikipedia queries, and file saving.
+- **Structured Output**: Produces results in a consistent JSON format, including both the research summary and the plan used.
+- **ReAct Agent**: Uses the Reasoning + Acting (ReAct) pattern to decide when and how to use tools.
+- **LLM Integration**: Supports both OpenAI GPT and Anthropic Claude models.
 
 ## Setup
 
-1. **Clone the repository:**
+1. **Clone the repository**
    ```bash
    git clone <your-repo-url>
    cd ResearchAgent
-   ```
+
 
 2. **Create a virtual environment:**
    ```bash
